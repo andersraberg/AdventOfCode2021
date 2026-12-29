@@ -8,7 +8,7 @@ node {
     }
 
     stage('Build') {
-        sh './gradlew clean build -Pversion=$BUILD_NUMBER --profile'
+        sh './gradlew build --configuration-cac--profile'
     }
 
     stage('Run') {
